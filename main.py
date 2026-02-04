@@ -26,5 +26,8 @@ print(acc)
 print("coefficient : \n" , linear.coef_)
 print("intercept : \n" ,linear.intercept_)
 
+prediction = linear.predict(x_test)
 
 
+for x in range(len(prediction)):
+    print(prediction[x], x_test[x], y_test[x])
